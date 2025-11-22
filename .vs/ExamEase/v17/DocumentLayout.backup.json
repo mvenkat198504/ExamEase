@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\SRM\\SEM 4\\ExamEase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\shared\\_layoutafterlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\shared\\_layoutafterlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\resources\\homepageresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\resources\\homepageresource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\exam\\viewrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\exam\\viewrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\exam\\addquestion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\exam\\addquestion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\question\\viewrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\question\\viewrecord.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\views\\question\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\views\\question\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\utils\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\utils\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|f:\\srm\\sem 4\\examease\\examease\\data\\defaultdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85CF9EAA-C82A-44FE-9D5C-56CF88170464}|ExamEase\\ExamEase.csproj|solutionrelative:examease\\data\\defaultdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Account\\Login.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDcAAAClAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T09:43:46.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\User\\Index.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T07:40:50.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Program.cs",
+              "RelativeDocumentMoniker": "ExamEase\\Program.cs",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Program.cs",
+              "RelativeToolTip": "ExamEase\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T07:40:03.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\_ViewStart.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T07:39:57.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAACpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T06:58:49.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\_ViewImports.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T06:58:43.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomePageResource.resx",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Resources\\HomePageResource.resx",
+              "RelativeDocumentMoniker": "ExamEase\\Resources\\HomePageResource.resx",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Resources\\HomePageResource.resx",
+              "RelativeToolTip": "ExamEase\\Resources\\HomePageResource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-09T06:50:40.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ExamEase\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ExamEase\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAC0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T06:46:39.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAqwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T06:46:16.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddQuestion.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Exam\\AddQuestion.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Exam\\AddQuestion.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Exam\\AddQuestion.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Exam\\AddQuestion.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T06:35:49.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewRecord.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Question\\ViewRecord.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Question\\ViewRecord.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Question\\ViewRecord.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Question\\ViewRecord.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T06:35:01.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\appsettings.json",
+              "RelativeDocumentMoniker": "ExamEase\\appsettings.json",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\appsettings.json",
+              "RelativeToolTip": "ExamEase\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T18:07:07.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_LayoutAfterLogin.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Shared\\_LayoutAfterLogin.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Shared\\_LayoutAfterLogin.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Shared\\_LayoutAfterLogin.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Shared\\_LayoutAfterLogin.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T10:01:11.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewRecord.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Exam\\ViewRecord.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Exam\\ViewRecord.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Exam\\ViewRecord.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Exam\\ViewRecord.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T06:37:55.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Question\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExamEase\\Views\\Question\\Index.cshtml",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Views\\Question\\Index.cshtml",
+              "RelativeToolTip": "ExamEase\\Views\\Question\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T06:33:25.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Util.cs",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Utils\\Util.cs",
+              "RelativeDocumentMoniker": "ExamEase\\Utils\\Util.cs",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Utils\\Util.cs",
+              "RelativeToolTip": "ExamEase\\Utils\\Util.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAD8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:49:20.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DefaultDBContext.cs",
+              "DocumentMoniker": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Data\\DefaultDBContext.cs",
+              "RelativeDocumentMoniker": "ExamEase\\Data\\DefaultDBContext.cs",
+              "ToolTip": "F:\\SRM\\SEM 4\\ExamEase\\ExamEase\\Data\\DefaultDBContext.cs",
+              "RelativeToolTip": "ExamEase\\Data\\DefaultDBContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:48:35.82Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

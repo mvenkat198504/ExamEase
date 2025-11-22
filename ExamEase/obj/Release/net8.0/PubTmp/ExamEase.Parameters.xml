@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="Srmprjexam" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^F:\\SRM\\SEM\ 4\\ExamEase\\ExamEase\\obj\\Release\\net8\.0\\PubTmp\\Out\\$" />
+  </parameter>
+</parameters>

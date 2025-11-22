@@ -1,0 +1,334 @@
+﻿@model ExamEase.Models.StudentExamResultList
+@using ExamEase.CustomHelper
+@{
+    if (User.IsInRole("Student"))
+    {
+        ViewBag.Title = $"{Model.ResultView.ExamName} {Resource.Result}";
+    }
+    else
+    {
+        ViewBag.Title = $"{Model.ResultView.StudentName} {Resource.Answer}";
+    }
+    Layout = "~/Views/Shared/_LayoutAfterLogin.cshtml";
+    bool isAdminOrTeacher = User.IsInRole("System Admin") || User.IsInRole("Teacher");
+    bool canSeeQuestionAndAnswer = (User.IsInRole("Student") && Model.ResultView.ReleaseAnswer == true) || isAdminOrTeacher;
+}
+
+<div class="row">
+    <div class="col-12">
+        <div style="--bs-breadcrumb-divider: '>';">
+            <ol class="breadcrumb m-0">
+                @if (User.IsInRole("Student"))
+                {
+                    <li class="breadcrumb-item fw-normal"><a class="color-primarycolor opacity-50" href="@Url.Action("pastexam","studentexam")">@Resource.PastExams</a></li>
+                }
+                else
+                {
+                    <li class="breadcrumb-item fw-normal"><a class="color-primarycolor opacity-50" href="@Url.Action("index")">@Resource.ExamResult</a></li>
+                    <li class="breadcrumb-item fw-normal"><a class="color-primarycolor opacity-50" href="@Url.Action("studentresult",new{Id=Model.ResultView.ExamId})">@Model.ResultView.ExamName</a></li>
+                }
+                <li class="breadcrumb-item fw-normal active">@ViewBag.Title</li>
+            </ol>
+        </div>
+        <div class="page-title-box d-sm-flex align-items-center justify-content-between pt-2">
+            <h4 class="pagetitle mb-sm-0 fw600">@ViewBag.Title</h4>
+        </div>
+    </div>
+</div>
+
+<section class="section mt-3">
+    <div class="bg-white rounded p-3 p-lg-4 p-xl-5 shadow">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.ExamName, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Html.DisplayFor(model => model.ResultView.ExamName, new { htmlAttributes = new { @class = "form-control d-block" } })</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.StudentName, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Html.DisplayFor(model => model.ResultView.StudentName, new { htmlAttributes = new { @class = "form-control" } })</div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.Passed, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>
+                        @if (Model.ResultView.Passed == true)
+                        {
+                            <span class="badge bg-success text-black fw500 fs-13">@Resource.Passed</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger fw500 fs-13">@Resource.Failed</span>
+                        }
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.ScoreToPass, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Model.ResultView.ScoreToPass</div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.YourScore, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Model.ResultView.YourScore / @Model.ResultView.TotalScore</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.AnsweredCorrect, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Model.ResultView.AnsweredCorrect / @Model.ResultView.TotalQuestions</div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.StartDateTime, htmlAttributes: new { @class = "fw600" })</div>
+                    <div class="datetimetext">@Model.ResultView.StartDateTime</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.EndDateTime, htmlAttributes: new { @class = "fw600" })</div>
+                    <div class="datetimetext">@Model.ResultView.EndDateTime</div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3 text-break">
+                    <div>@Html.LabelFor(model => model.ResultView.TimeTaken, htmlAttributes: new { @class = "fw600" })</div>
+                    <div>@Model.ResultView.TimeTaken @Resource.Minutes</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    @if (canSeeQuestionAndAnswer)
+    {
+        <div class="print-page-break"></div>
+        for (var i = 0; i < Model.Listing.Count; i++)
+        {
+            <div id="question-@Model.Listing[i].Id" class="bg-white rounded p-3 p-lg-4 p-xl-5 shadow mt-4">
+                <div class="fs-14 pb-2 mb-3 d-flex justify-content-between border-bottom">
+                    <div class="text-start">
+                        Question @Model.Listing[i].QuestionNumber: @Model.Listing[i].Mark Marks
+                    </div>
+                    <div class="text-end">
+                        @Resource.YourScore:
+                        @if (Model.Listing[i].MarksObtained == null && Model.Listing[i].QuestionType == ProjectEnum.QuestionType.ESSAY.ToString())
+                        {
+                            <span>Pending</span>
+                        }
+                        else
+                        {
+                            <span>@Model.Listing[i].MarksObtained</span>
+                        }
+                    </div>
+                </div>
+                <div class="form-group mb-1">
+                    <p id="question" class="form-control-plaintext fs-18 fw600">
+                        @Model.Listing[i].QuestionText
+                    </p>
+                </div>
+                @if (Model.Listing[i].QuestionType == ProjectEnum.QuestionType.MCQ.ToString())
+                {
+                    foreach (var ans in Model.Listing[i].AnswerList)
+                    {
+                        <div>
+                            <span>@CustomHelper.CustomRadioButton(Model.Listing[i].QuestionId.ToString().Substring(0, 8), $"{Model.Listing[i].QuestionId.ToString().Substring(0, 8)}_" + ans.Text, ans.Id, ans.Text, Model.Listing[i].SelectedAnswerId, "")</span>
+                            @if (ans.IsCorrect == true)
+                            {
+                                <i class="fa-solid fa-check fw600 fs-20 text-edit align-middle"></i>
+                            }
+                            else
+                            {
+                                <i class="fa-solid fa-xmark fw600 fs-20 text-delete align-middle"></i>
+                            }
+                        </div>
+                    }
+                }
+                else if (Model.Listing[i].QuestionType == ProjectEnum.QuestionType.MAQ.ToString())
+                {
+                    if (Model.Listing[i].AnswerList != null)
+                    {
+                        for (int j = 0; j < Model.Listing[i].AnswerList.Count; j++)
+                        {
+                            <div class="d-flex align-items-center mb-1">
+                                <input class="form-check-input mt-0 me-2" type="checkbox" value="true"
+                                @(Model.Listing[i].AnswerList[j].Selected == true ? "checked" : "") style="width:1.2em;height:1.2em;vertical-align:middle;" />
+
+                                <div class="">@Model.Listing[i].AnswerList[j].Text</div>
+
+                                @if (Model.Listing[i].AnswerList[j].IsCorrect == true)
+                                {
+                                    <i class="fa-solid fa-check fw600 fs-20 text-edit align-middle ps-3"></i>
+                                }
+                                else
+                                {
+                                    <i class="fa-solid fa-xmark fw600 fs-20 text-delete align-middle ps-3"></i>
+                                }
+                            </div>
+                        }
+                    }
+                }
+                else if (Model.Listing[i].QuestionType == ProjectEnum.QuestionType.SA.ToString())
+                {
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="color-primarycolor">@Resource.StudentAnswer</div>
+                            <div><textarea class="form-control" rows="3" readonly>@Model.Listing[i].AnswerText</textarea></div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="color-primarycolor">
+                                @Resource.AcceptedAnswers
+                                @if (isAdminOrTeacher)
+                                {
+                                    <a class="color-secondarycolor fs-12 hover-color-primarycolor" href="@Url.Action("edit","answer",new { Id = Model.Listing[i].QuestionId } )" target="_blank">Add</a>
+                                }
+                            </div>
+                            <div>
+                                @foreach (var correctOption in Model.Listing[i].CorrectAnswerText)
+                                {
+                                    <textarea class="form-control" rows="1" readonly>@correctOption</textarea>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                }
+                else if (Model.Listing[i].QuestionType == ProjectEnum.QuestionType.ESSAY.ToString())
+                {
+                    <div>
+                        @if (Model.Listing[i].MarksObtained == null && Model.Listing[i].QuestionType == ProjectEnum.QuestionType.ESSAY.ToString())
+                        {
+                            <div class="text-info small pb-2">🕓 @Resource.EssaySubmissionPendingReview</div>
+                        }
+                        <div class="color-primarycolor">@Resource.StudentAnswer</div>
+
+                        @* 'no-print' class hides the textarea on the printed page, to avoid showing the limited textarea (rows=15) in the PDF when the student clicks "Print Result". *@
+                        <div class="no-print"><textarea class="w-100 border rounded p-2" rows="15" readonly>@Model.Listing[i].AnswerText</textarea></div>
+
+                        @* 'printonly' class hides the text on screen and shows it only in the printed version, to display the full answer text in the PDF when the student clicks "Print Result". *@
+                        <div class="printonly text-pre-wrap text-break">@Model.Listing[i].AnswerText</div>
+
+                        @if (isAdminOrTeacher)
+                        {
+                            <div class="marking-section bg-light rounded p-4 mt-2 border">
+                                <input class="StudentAnswerId" asp-for="Listing[i].Id" hidden />
+
+                                <h4 class="text-uppercase small">@Resource.TeacherMarkingSection</h4>
+
+                                <div><label asp-for="Listing[i].EssayMark" class="form-label color-primarycolor"></label></div>
+                                @Html.EditorFor(model => model.Listing[i].EssayMark, new { htmlAttributes = new { @class = "form-control EssayMark", @type = "number", @step = ".01", @max = Model.Listing[i].Mark, @min = "0.01" } })
+                                <div class="text-danger EssayMarkError"></div>
+
+                                <div><label asp-for="Listing[i].TeacherRemarks" class="form-label color-primarycolor pt-2"></label></div>
+                                @Html.TextAreaFor(m => m.Listing[i].TeacherRemarks, htmlAttributes: new { @rows = "4", @class = "form-control TeacherRemarks", @maxlength = 4000 })
+                                <div class="text-danger TeacherRemarksError"></div>
+
+                                <button type="button" class="btn form-btn update-mark btn-primary hover-boxshadow cursor-pointer me-1 mt-2">Update</button>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        }
+    }
+    <div class="row mt-4">
+        <div class="col-12">
+            @if (User.IsInRole("Student"))
+            {
+                <a class="btn form-btn btn-secondary hover-boxshadow me-1" href="@Url.Action("pastexam","studentexam")">@Resource.BackToList</a>
+            }
+            <span class="btn form-btn btn-primary hover-boxshadow cursor-pointer me-1" onclick="window.print()">@Resource.PrintResult</span>
+        </div>
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const radioButtons = document.querySelectorAll('input[type="radio"]');
+            radioButtons.forEach(radioButton => {
+                radioButton.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    return false;
+                });
+            });
+
+            document.querySelectorAll('.btn.update-mark').forEach(button => {
+                button.addEventListener('click', function () {
+                    const container = this.closest('.marking-section');
+
+                    const essayMarkInput = container.querySelector('input.EssayMark');
+                    const remarksInput = container.querySelector('textarea.TeacherRemarks');
+
+                    const essayMarkStr = essayMarkInput?.value.trim();
+                    const remarks = remarksInput?.value.trim();
+
+                    const essayMarkError = container.querySelector('.EssayMarkError');
+                    const remarksError = container.querySelector('.TeacherRemarksError');
+
+                    let hasError = false;
+                    let maxMark = parseFloat(essayMarkInput.getAttribute("max"));
+
+                    // Validate Essay Mark
+                    let essayMark = parseFloat(essayMarkStr);
+                    if (!essayMarkStr) {
+                        essayMarkError.innerText = "Please enter the marks.";
+                        hasError = true;
+                        essayMarkInput.focus();
+                    } else if (isNaN(essayMark)) {
+                        essayMarkError.innerText = "Please enter numbers only.";
+                        hasError = true;
+                        essayMarkInput.focus();
+                    } else if (essayMark < 0.01 || essayMark > maxMark) {
+                        essayMarkError.innerText = "Please enter a number between 0.01 and " + maxMark + ".";
+                        hasError = true;
+                        essayMarkInput.focus();
+                    } else {
+                        essayMarkError.innerText = "";
+                    }
+
+                    // Validate Remarks
+                    if (!remarks) {
+                        remarksError.innerText = "Please enter a remark.";
+                        if (!hasError) remarksInput.focus();
+                        hasError = true;
+                    } else {
+                        remarksError.innerText = "";
+                    }
+
+                    // Proceed if no errors
+                    if (!hasError) {
+
+                        let id = container.querySelector('input.StudentAnswerId').value;
+
+                        $.ajax({
+                            type: 'POST',
+                            url: '/Result/MarkEssay',
+                            data: { id: id, mark: essayMark, remarks: remarks },
+                            success: function () {
+                                location.reload();
+                            },
+                            error: function () {
+                                alert("Error while inserting data");
+                            }
+                        });
+
+                    }
+                });
+            });
+
+
+        });
+    </script>
+}
